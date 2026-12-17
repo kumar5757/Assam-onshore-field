@@ -33,3 +33,6 @@ Capture → Structure → Context → Insight → Visualize → Simulate → Act
 
 ---
 *Framework content rephrased and re-applied for compliance with source licensing restrictions.*
+
+
+https://mdipietro09.github.io/ClaudeCodeAI/OILmap/OIL.html
